@@ -1,0 +1,43 @@
+{
+  "scriptId": "337",
+  "url": "file:///C:/Users/nflu/OneDrive%20-%20sluz/Documents/BBZW/M450/quadratic/quadratic_equation.ts",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [
+        {
+          "startOffset": 0,
+          "endOffset": 267,
+          "count": 1
+        }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "solve",
+      "ranges": [
+        {
+          "startOffset": 7,
+          "endOffset": 266,
+          "count": 3
+        },
+        {
+          "startOffset": 78,
+          "endOffset": 176,
+          "count": 1
+        },
+        {
+          "startOffset": 176,
+          "endOffset": 264,
+          "count": 2
+        },
+        {
+          "startOffset": 194,
+          "endOffset": 264,
+          "count": 1
+        }
+      ],
+      "isBlockCoverage": true
+    }
+  ]
+}
