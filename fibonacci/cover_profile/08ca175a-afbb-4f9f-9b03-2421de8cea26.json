@@ -1,0 +1,53 @@
+{
+  "scriptId": "337",
+  "url": "file:///C:/Users/nflu/OneDrive%20-%20sluz/Documents/BBZW/M450/fibonacci/fibonacci.js",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [
+        {
+          "startOffset": 0,
+          "endOffset": 222,
+          "count": 1
+        }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "fibonacci",
+      "ranges": [
+        {
+          "startOffset": 7,
+          "endOffset": 222,
+          "count": 13
+        },
+        {
+          "startOffset": 59,
+          "endOffset": 68,
+          "count": 12
+        },
+        {
+          "startOffset": 70,
+          "endOffset": 219,
+          "count": 11
+        },
+        {
+          "startOffset": 97,
+          "endOffset": 104,
+          "count": 3
+        },
+        {
+          "startOffset": 112,
+          "endOffset": 138,
+          "count": 7
+        },
+        {
+          "startOffset": 146,
+          "endOffset": 207,
+          "count": 4
+        }
+      ],
+      "isBlockCoverage": true
+    }
+  ]
+}
